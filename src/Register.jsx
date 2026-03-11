@@ -17,7 +17,7 @@ function Reg()
     {
         try
         {
-            const res=await axios.post("http://loclahost:8080/reg",data)
+            const res=await axios.post("https://new-3-puyq.onrender.com/register",data)
             alert(res.data)
         }
         catch(xyz)
